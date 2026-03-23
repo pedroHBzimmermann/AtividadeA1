@@ -1,0 +1,30 @@
+Pensei organizar assim, verifique se está adequado com a atividade:
+
+1- Para séries multivariadas independentes:
+	a. Inandiplência em SC (dados trimestrais de 2016-2023)
+		alvos: txinad_microempresa_sc
+			txinad_pequenoporte_sc
+			txinad_mei_sc
+	
+	b. Contratações liquidas em SC (dados mensais de 2020-2025)
+		alvos: Admissões liquidas
+
+	c. CAMELS_BR em SC (dados diarios) -> Talvez?
+		alvos: vazão
+		covariaves: temperatura, precipitação, evapotransipiração e umidade do solo
+
+2 - Para séries com covariadas:
+	a. Covariadas Conhecidas: Inandiplência
+		alvos: txinad_microempresa_sc
+			txinad_pequenoporte_sc
+			txinad_mei_sc 
+		covariadas conhecidas: taxas de juros de microempresa, pequenoporte e mei
+	
+	b. Covariadas do passado:
+		alvos: Admissões liquidas
+		covariadas: pib, produção industrial e inflação
+	
+	c.Covariadas do passado:
+		alvos: Admissões liquidas
+		covariadas: pib, produção industrial e inflação + vazão, temperatura, precipitação, evapotransipiração e umidade do solo
+				
